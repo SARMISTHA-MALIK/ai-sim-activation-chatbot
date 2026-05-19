@@ -1,287 +1,171 @@
-# AI-Powered SIM Activation Chatbot
+# AI SIM Activation Chatbot
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
+An intelligent chatbot application designed to provide comprehensive support for telecom services including SIM activation, eKYC verification, OTP troubleshooting, number porting, and network signal issues.
 
-AI-powered telecom customer support chatbot for SIM activation, eKYC verification, OTP troubleshooting, and number porting using RAG, LangChain, FastAPI, and AWS Bedrock.
+## Features
 
-## 🚀 Features
+### 🔧 Core Functionalities
 
-- **SIM Activation Support**: Guided assistance for activating new SIM cards
-- **eKYC Verification**: Automated electronic Know Your Customer verification
-- **OTP Troubleshooting**: Help with OTP delivery and verification issues
-- **Number Porting**: Support for telecom number porting requests
-- **RAG (Retrieval-Augmented Generation)**: Intelligent document retrieval and context-aware responses
-- **Multi-turn Conversations**: Context-aware conversation management
-- **AWS Bedrock Integration**: Leveraging advanced LLMs through AWS Bedrock
-- **REST API**: FastAPI-based scalable backend
+1. **SIM Activation Guidance**
+   - Step-by-step activation process
+   - Physical SIM and eSIM support
+   - Troubleshooting for activation failures
 
-## 📋 Prerequisites
+2. **eKYC Verification Support**
+   - Document requirements information
+   - Verification process guidance
+   - Status tracking assistance
 
-- Python 3.9+
-- AWS Account with Bedrock access
-- LangChain 0.1.0+
-- FastAPI 0.104.1+
+3. **OTP Troubleshooting**
+   - OTP delivery issues resolution
+   - SMS troubleshooting
+   - Resend OTP assistance
 
-## 🔧 Installation
+4. **Number Porting Assistance**
+   - MNP (Mobile Number Portability) guidance
+   - UPC (Unique Porting Code) information
+   - Process timeline and requirements
 
-### 1. Clone the Repository
+5. **Signal Issue Troubleshooting**
+   - Network connectivity diagnostics
+   - Coverage area information
+   - Connection mode optimization (2G/3G/4G/5G)
+
+## Project Structure
+
+```
+ai-sim-activation-chatbot/
+├── app.py                    # Flask application and API endpoints
+├── chatbot.py               # Chatbot logic and message processing
+├── requirements.txt         # Python dependencies
+├── README.md               # Project documentation
+├── .gitignore              # Git ignore rules
+└── data/
+    └── telecom_faq.json    # FAQ database
+```
+
+## Installation
+
+1. Clone the repository:
 ```bash
 git clone https://github.com/SARMISTHA-MALIK/ai-sim-activation-chatbot.git
 cd ai-sim-activation-chatbot
 ```
 
-### 2. Create Virtual Environment
+2. Create a virtual environment:
 ```bash
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 ```
 
-### 3. Install Dependencies
+3. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Configure AWS Credentials
+## Usage
+
+1. Start the Flask application:
 ```bash
-aws configure
+python app.py
 ```
 
-### 5. Set Environment Variables
-```bash
-cp .env.example .env
-# Edit .env with your configuration
-```
+2. The API will be available at `http://localhost:5000`
 
-## 📁 Project Structure
+## API Endpoints
 
-```
-ai-sim-activation-chatbot/
-├── src/
-│   ├── main.py                 # FastAPI application entry point
-│   ├── config.py              # Configuration management
-│   ├── models/
-│   │   ├── __init__.py
-│   │   ├── request_models.py  # Pydantic request models
-│   │   ├── response_models.py # Pydantic response models
-│   │   └── schemas.py         # Data schemas
-│   ├── rag/
-│   │   ├── __init__.py
-│   │   ├── document_loader.py # Document ingestion
-│   │   ├── vector_store.py    # Vector database management
-│   │   └── retriever.py       # RAG retriever logic
-│   ├── llm/
-│   │   ├── __init__.py
-│   │   ├── bedrock_client.py  # AWS Bedrock integration
-│   │   ├── prompt_templates.py # LLM prompt templates
-│   │   └── chain_builder.py   # LangChain chains
-│   ├── chatbot/
-│   │   ├── __init__.py
-│   │   ├── chat_manager.py    # Chat conversation manager
-│   │   ├── context_manager.py # Context handling
-│   │   └── validators.py      # Input validation
-│   ├── api/
-│   │   ├── __init__.py
-│   │   ├── routes.py          # API endpoints
-│   │   ├── middleware.py      # Custom middleware
-│   │   └── error_handlers.py  # Error handling
-│   └── utils/
-│       ├── __init__.py
-│       ├── logger.py          # Logging configuration
-│       ├── cache.py           # Caching utilities
-│       └── helpers.py         # Helper functions
-├── data/
-│   ├── documents/             # Knowledge base documents
-│   ├── samples/               # Sample data
-│   └── vectors/               # Vector store (if local)
-├── tests/
-│   ├── __init__.py
-│   ├── test_llm.py           # LLM tests
-│   ├── test_rag.py           # RAG tests
-│   ├── test_chatbot.py       # Chatbot tests
-│   └── test_api.py           # API tests
-├── notebooks/
-│   ├── rag_exploration.ipynb      # RAG experimentation
-│   ├── prompt_optimization.ipynb  # Prompt tuning
-│   └── evaluation.ipynb           # Model evaluation
-├── config/
-│   ├── development.yaml       # Development config
-│   ├── production.yaml        # Production config
-│   └── prompts/               # Prompt templates
-├── scripts/
-│   ├── ingest_documents.py   # Document ingestion script
-│   ├── test_bedrock.py       # Test AWS Bedrock connection
-│   ├── seed_knowledge_base.py # Initialize knowledge base
-│   └── benchmark.py          # Performance benchmarking
-├── docker/
-│   ├── Dockerfile
-│   └── docker-compose.yml
-├── requirements.txt           # Python dependencies
-├── .env.example              # Environment variables template
-├── .gitignore               # Git ignore rules
-├── pytest.ini               # Pytest configuration
-└── README.md                # This file
-```
+### POST /api/chat
+Send a message to the chatbot and receive a response.
 
-## 🚀 Quick Start
-
-### Run the Application
-
-```bash
-cd src
-uvicorn main:app --reload --port 8000
-```
-
-The API will be available at `http://localhost:8000`
-API Documentation: `http://localhost:8000/docs`
-
-### Test the Chatbot
-
-```bash
-# Run unit tests
-pytest tests/ -v
-
-# Run with coverage
-pytest tests/ --cov=src --cov-report=html
-```
-
-### Docker Deployment
-
-```bash
-docker-compose up --build
-```
-
-## 📡 API Endpoints
-
-### Chat Endpoint
-```bash
-POST /api/v1/chat
-Content-Type: application/json
-
+**Request:**
+```json
 {
-  "message": "I want to activate my new SIM card",
-  "session_id": "user_session_123",
-  "context": {
-    "customer_type": "new",
-    "issue_type": "sim_activation"
-  }
+  "message": "How do I activate my SIM?"
 }
 ```
 
-### Health Check
-```bash
-GET /api/v1/health
+**Response:**
+```json
+{
+  "success": true,
+  "response": "To activate a new SIM card: 1) Insert the SIM 2) Contact our customer service...",
+  "category": "sim-activation",
+  "suggestions": ["Do you need help with physical SIM or eSIM?"]
+}
 ```
 
-### Session Management
-```bash
-GET /api/v1/sessions/{session_id}
-DELETE /api/v1/sessions/{session_id}
+### GET /api/health
+Health check endpoint to verify the service is running.
+
+**Response:**
+```json
+{
+  "status": "healthy"
+}
 ```
 
-## ⚙️ Configuration
+### GET /api/categories
+Get available help categories.
 
-### AWS Bedrock Setup
-
-1. Enable Bedrock in your AWS account
-2. Request access to desired models (Claude, Llama 2, etc.)
-3. Set AWS credentials via `aws configure`
-
-### Environment Variables
-
-```env
-# AWS Configuration
-AWS_REGION=us-east-1
-AWS_BEDROCK_MODEL_ID=anthropic.claude-3-sonnet-20240229-v1:0
-
-# Application
-APP_ENV=development
-DEBUG=True
-LOG_LEVEL=INFO
-
-# Vector Store
-VECTOR_STORE_TYPE=pinecone  # or 'faiss', 'chroma'
-PINECONE_API_KEY=your_key
-PINECONE_INDEX_NAME=sim-chatbot
-
-# LangChain
-LANGCHAIN_TRACING_V2=true
-LANGCHAIN_API_KEY=your_key
-
-# API
-API_PORT=8000
-API_WORKERS=4
+**Response:**
+```json
+{
+  "categories": [
+    "sim-activation",
+    "ekyc-verification",
+    "otp-troubleshooting",
+    "number-porting",
+    "signal-issues"
+  ]
+}
 ```
 
-## 📚 Document Management
+### GET /api/faq?category=sim-activation
+Get FAQ based on category.
 
-To ingest your knowledge base documents:
-
-```bash
-python scripts/ingest_documents.py \
-  --input data/documents/ \
-  --index-name sim-chatbot \
-  --chunk-size 500 \
-  --overlap 50
+**Response:**
+```json
+{
+  "faq": [
+    {
+      "question": "What is the process of SIM activation?",
+      "answer": "..."
+    }
+  ]
+}
 ```
 
-## 🧪 Testing
+## Configuration
 
-```bash
-# Run all tests
-pytest
+Environment Variables:
+- `PORT`: Server port (default: 5000)
+- `FLASK_ENV`: Environment mode (development/production)
 
-# Run specific test file
-pytest tests/test_chatbot.py
+## Technologies Used
 
-# Run with markers
-pytest -m unit
-pytest -m integration
+- **Backend Framework**: Flask
+- **Language**: Python 3.8+
+- **CORS Support**: Flask-CORS for cross-origin requests
+- **Data Format**: JSON
 
-# Generate coverage report
-pytest --cov=src --cov-report=html
-```
+## Future Enhancements
 
-## 📊 Performance & Monitoring
+- [ ] Natural Language Processing (NLP) integration
+- [ ] Machine Learning model for intent classification
+- [ ] Multi-language support
+- [ ] Database integration for user sessions
+- [ ] Real-time notification system
+- [ ] Integration with telecom provider APIs
+- [ ] User authentication and profile management
 
-- FastAPI automatic performance metrics
-- LangChain tracing integration
-- CloudWatch logs for AWS Bedrock calls
-- Custom prometheus metrics
+## Contributing
 
-## 🔐 Security
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-- Environment-based configuration
-- AWS IAM role-based access
-- API rate limiting
-- Input validation and sanitization
-- Secure session management
+## License
 
-## 🤝 Contributing
+This project is licensed under the MIT License.
 
-Contributions are welcome! Please:
+## Support
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 📧 Support
-
-For issues and questions, please open a GitHub issue or contact the maintainers.
-
-## 🙋 Authors
-
-- **SARMISTHA-MALIK** - *Initial work*
-
-## 🙏 Acknowledgments
-
-- LangChain for RAG and chain building
-- AWS Bedrock for LLM access
-- FastAPI for the REST framework
-- The open-source community
+For support, please create an issue in the repository or contact the development team.

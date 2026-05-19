@@ -132,9 +132,3 @@ dmypy.json
 # OS
 .DS_Store
 Thumbs.db
-
-# Project specific
-/logs/
-/data/vectors/
-/data/documents/
-.env.local

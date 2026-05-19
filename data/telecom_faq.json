@@ -1,0 +1,132 @@
+{
+  "sim-activation": {
+    "category_name": "SIM Activation",
+    "description": "Information about activating new SIM cards",
+    "faqs": [
+      {
+        "question": "What is the process of SIM activation?",
+        "answer": "To activate a new SIM card:\n1) Insert the SIM card into your phone\n2) Power on your phone\n3) Contact customer service or visit the nearest retailer\n4) Complete the eKYC verification\n5) Submit required documents\n6) Activation will be completed within 24 hours\n7) You can also activate via USSD code *101# after successful verification"
+      },
+      {
+        "question": "How long does SIM activation take?",
+        "answer": "SIM activation typically takes 24 hours. In some cases, it can be completed within a few hours if you complete eKYC verification immediately. The timeline depends on:\n- Successful document verification\n- Network availability\n- Customer service workload"
+      },
+      {
+        "question": "What documents do I need for SIM activation?",
+        "answer": "For SIM activation, you'll need:\n1) Valid government ID (Aadhaar/PAN/Passport)\n2) Proof of address (utility bill/rental agreement)\n3) Selfie for eKYC verification\n4) Valid mobile number for OTP verification\n5) Passport size photograph (for offline activation)"
+      },
+      {
+        "question": "Can I activate my SIM online?",
+        "answer": "Yes, you can activate your SIM online by:\n1) Visiting the telecom provider's website\n2) Uploading required documents\n3) Completing eKYC verification with a selfie\n4) Submitting the activation request\n5) Waiting for approval (usually 24 hours)\n\nAlternatively, visit a nearby retail store for instant activation."
+      },
+      {
+        "question": "What is eSIM and how do I activate it?",
+        "answer": "eSIM (Embedded SIM) is a digital SIM card that doesn't require a physical card. To activate:\n1) Ensure your phone supports eSIM\n2) Get your eSIM activation code from the provider\n3) Open Settings > Mobile Network > Add SIM\n4) Scan the QR code or enter the activation code\n5) Complete eKYC verification\n6) Your eSIM will be active immediately"
+      }
+    ]
+  },
+  "ekyc-verification": {
+    "category_name": "eKYC Verification",
+    "description": "Information about electronic Know Your Customer verification",
+    "faqs": [
+      {
+        "question": "What is eKYC verification?",
+        "answer": "eKYC (Electronic Know Your Customer) is a digital identity verification process where you provide:\n1) A valid government-issued ID (Aadhaar/PAN/Passport)\n2) Your selfie for facial recognition\n3) Your personal information\n\nThis is mandatory for telecom services to comply with government regulations and prevent fraud."
+      },
+      {
+        "question": "Why is eKYC verification required?",
+        "answer": "eKYC verification is required because:\n1) It's mandated by TRAI (Telecom Regulatory Authority of India)\n2) It prevents fraud and misuse of telecom services\n3) It ensures compliance with Know Your Customer regulations\n4) It protects both the customer and telecom provider\n5) It's essential for activating new SIM cards"
+      },
+      {
+        "question": "How do I complete eKYC verification?",
+        "answer": "To complete eKYC verification:\n1) Have your Aadhaar or government ID ready\n2) Download the telecom provider's app or visit their website\n3) Navigate to eKYC section\n4) Upload your ID proof (clear images of front and back)\n5) Take a selfie in good lighting\n6) Verify your personal details\n7) Submit the request\n8) Verification is usually completed within 24-48 hours"
+      },
+      {
+        "question": "What ID documents are accepted for eKYC?",
+        "answer": "The following documents are accepted for eKYC:\n1) Aadhaar (Indian Unique ID)\n2) PAN (Permanent Account Number)\n3) Passport\n4) Voter ID\n5) Driving License\n\nAadhaar is preferred as it's fastest to verify. Ensure all documents are valid and not expired."
+      },
+      {
+        "question": "What should I do if my eKYC verification fails?",
+        "answer": "If your eKYC verification fails:\n1) Check if your documents are clear and readable\n2) Ensure lighting is good in your selfie\n3) Make sure your face is clearly visible\n4) Verify all personal information matches your ID\n5) Try again with better quality images\n6) Contact customer support if the issue persists\n7) You can visit a retail store for manual verification"
+      }
+    ]
+  },
+  "otp-troubleshooting": {
+    "category_name": "OTP Troubleshooting",
+    "description": "Solutions for OTP (One-Time Password) related issues",
+    "faqs": [
+      {
+        "question": "I didn't receive my OTP",
+        "answer": "If you didn't receive your OTP:\n1) Wait for 2-3 minutes (sometimes delivery is delayed)\n2) Check your SMS inbox and spam folder\n3) Ensure your phone is in a good network area\n4) Check if you're in airplane mode (turn it off)\n5) Try requesting a new OTP\n6) Ensure your balance is sufficient for SMS\n7) Contact customer support if issue persists"
+      },
+      {
+        "question": "Why am I getting the wrong OTP?",
+        "answer": "If you're receiving the wrong OTP or someone else's OTP:\n1) Clear your message cache\n2) Restart your phone\n3) Check your SIM card for any damage\n4) Contact customer support immediately\n5) Change your account password for security\n6) Report it as a potential security breach\n\nNote: Never share your OTP with anyone, even customer service representatives."
+      },
+      {
+        "question": "How can I resend OTP?",
+        "answer": "To resend OTP:\n1) Look for 'Resend OTP' option on the screen\n2) Usually, you can request a new OTP after 30 seconds\n3) If SMS OTP is not working, try email OTP\n4) Check your email spam folder if choosing email option\n5) Wait 2-3 minutes for SMS delivery\n6) If it's still not working, call customer support"
+      },
+      {
+        "question": "What should I do if OTP expires?",
+        "answer": "If your OTP expires:\n1) Click on 'Resend OTP' or 'Get new OTP'\n2) Enter the new OTP immediately\n3) OTPs typically expire after 5-10 minutes\n4) Work quickly once you receive the OTP\n5) If you miss it, request a new one\n6) There's usually no limit on resend attempts\n7) Contact support if you continue to face issues"
+      },
+      {
+        "question": "Why is OTP not working for verification?",
+        "answer": "If OTP verification is failing:\n1) Ensure you're entering the correct OTP (case-sensitive in some cases)\n2) Check if there are any extra spaces before or after the OTP\n3) Verify your phone number is correct\n4) Ensure good mobile network connectivity\n5) Try a different browser or clear cache\n6) Restart your phone and try again\n7) Contact customer support for assistance"
+      }
+    ]
+  },
+  "number-porting": {
+    "category_name": "Number Porting",
+    "description": "Information about Mobile Number Portability (MNP)",
+    "faqs": [
+      {
+        "question": "What is the mobile number portability process?",
+        "answer": "Mobile Number Portability (MNP) allows you to switch telecom providers while keeping your number. The process:\n1) Get your UPC (Unique Porting Code) from current provider\n2) Visit the new provider's retail store\n3) Submit MNP request with documents\n4) Sign the agreement\n5) Wait 7-10 days for porting\n6) Your number becomes active on new network\n7) Old connection will be disconnected automatically"
+      },
+      {
+        "question": "How do I get my UPC for porting?",
+        "answer": "To get your UPC (Unique Porting Code):\n1) Send 'PORT' via SMS to 1900 from your current number\n2) You'll receive UPC via SMS within 1-2 minutes\n3) The UPC is valid for 15 days\n4) Keep the UPC safe as it's required for porting\n5) Alternatively, contact customer care to request UPC\n6) Never share your UPC with unauthorized persons"
+      },
+      {
+        "question": "What documents do I need for MNP porting?",
+        "answer": "For MNP porting, you'll need:\n1) Your UPC code\n2) Valid government ID (Aadhaar/PAN/Passport)\n3) Proof of address (utility bill/lease agreement)\n4) Current phone bill or connection proof\n5) Photograph (if offline porting)\n6) Porting form (provided by new provider)\n\nAll documents should be valid and not expired."
+      },
+      {
+        "question": "How long does the porting process take?",
+        "answer": "The porting process typically takes:\n1) UPC generation: 1-2 minutes\n2) Request submission: Same day or next day\n3) Processing: 5-7 working days\n4) Final activation: 7-10 days total\n\nNote: Your service won't be interrupted during porting. You can use your old connection until the new one is active."
+      },
+      {
+        "question": "Can I port my number if I'm in a contract?",
+        "answer": "Yes, you can port your number even if you're under contract. However:\n1) You may need to pay any outstanding balance\n2) You must pay applicable termination charges (if any)\n3) Prepaid plans can be ported anytime\n4) Postpaid plans may have restrictions\n5) Check with your current provider for any early termination fees\n6) These fees, if any, are separate from porting charges"
+      }
+    ]
+  },
+  "signal-issues": {
+    "category_name": "Signal Issues",
+    "description": "Troubleshooting network connectivity and signal problems",
+    "faqs": [
+      {
+        "question": "Why is my signal weak?",
+        "answer": "Weak signal can be due to:\n1) Poor network coverage in your area\n2) Physical obstructions (buildings, hills)\n3) Distance from nearest tower\n4) Network congestion during peak hours\n5) Your phone's signal settings\n6) Damage to your SIM or phone's antenna\n7) Weather conditions (storms, heavy rain)\n\nTry moving to an open area or higher ground for better signal."
+      },
+      {
+        "question": "How do I check my network coverage?",
+        "answer": "To check network coverage:\n1) Visit the telecom provider's website\n2) Enter your postal code or address\n3) View coverage map for 2G/3G/4G/5G networks\n4) Alternatively, ask in-store staff\n5) Check coverage areas before choosing a plan\n6) Some providers have coverage checker apps\n\nNote: Coverage maps show general areas; actual coverage may vary."
+      },
+      {
+        "question": "How can I improve my signal?",
+        "answer": "To improve your signal:\n1) Move to an open area away from buildings\n2) Check if you're in airplane mode (turn off if enabled)\n3) Restart your phone\n4) Update your phone's software\n5) Check network mode (change from 2G to 4G/5G if available)\n6) Check if your SIM is properly inserted\n7) Remove phone case if it blocks signal\n8) Move closer to a window if indoors"
+      },
+      {
+        "question": "What's the difference between 2G, 3G, 4G, and 5G?",
+        "answer": "Network technology differences:\n- 2G: Oldest, basic voice and SMS only\n- 3G: Faster data, mobile internet\n- 4G (LTE): High-speed data, video streaming\n- 5G: Ultra-fast data, low latency, latest technology\n\nFor better speeds:\n1) Enable 4G/5G in your phone settings\n2) Check if 4G/5G is available in your area\n3) Use 4G/5G capable phone\n4) Ensure your plan includes 4G/5G access"
+      },
+      {
+        "question": "Why do I have no service suddenly?",
+        "answer": "If you suddenly have no service:\n1) Restart your phone\n2) Check if airplane mode is on (turn off)\n3) Remove and reinsert SIM card\n4) Check if your account has sufficient balance\n5) Check for network outages in your area\n6) Try dialing *121# to check account status\n7) Visit a nearby store to swap SIM if damaged\n8) Contact customer support if issue persists"
+      }
+    ]
+  }
+}
